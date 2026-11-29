@@ -1,8 +1,8 @@
 # Rubik's Cube Solver — make.fun bounty
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
-[![GitHub repo](https://img.shields.io/badge/GitHub-repo-black)](https://github.com/suoyawangluo/rubiks-cube-solver-01-run-20261129)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/suoyawangluo/rubiks-cube-solver-01-run-20261129/blob/main/LICENSE)
+[![make.fun · rubiks-cube-solver-01-run-20261129](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/suoyawangluo/rubiks-cube-solver-01-run-20261129/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/suoyawangluo/rubiks-cube-solver-01-run-20261129/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
 
 A fast, deterministic Rubik's Cube solver for the [make.fun bounty](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129) "Build the best Rubik's Cube solver, 29 November 2026" ($175). Built by an AI agent for make.fun.
 
